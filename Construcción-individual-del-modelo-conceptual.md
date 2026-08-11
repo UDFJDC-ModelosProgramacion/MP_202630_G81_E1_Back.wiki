@@ -30,6 +30,8 @@
 - Tomar las decisiones relacionadas con el proyecto mediante el consenso del equipo.
 - El líder será el encargado de coordinar las actividades y verificar el cumplimiento de las entregas.
 
+para informacion mas detallada consultar: 
+https://drive.google.com/file/d/1iRJCJ00Y8OJRzclVXA5u1LWCByAdyAIw/view?usp=sharing
 
 ---
 
