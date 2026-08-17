@@ -161,6 +161,6 @@ Después de revisar el modelo UML consolidado, se verificó el cumplimiento de l
 
 ### Resultado de la revisión
 ### Modelo UML consolidado
-<img width="1600" height="1104" alt="image" src="https://github.com/user-attachments/assets/98b5954a-b723-4d27-8148-33fc804e9574" />
-
+<img width="8926" height="4942" alt="mermaid-diagram-2026-08-16-220136" src="https://github.com/user-attachments/assets/08685860-d365-4b67-b3f5-3cfa79cd50db" />
 **El modelo UML consolidado cumple con los elementos establecidos en la lista de chequeo.**
+
