@@ -28,3 +28,5 @@ Esto cumple con el requisito de "si no se puede enviar un SMS, se envía un emai
 En los dos casos se aplica el mismo principio: separar el qué se hace (SolicitudAdopcion, Notificacion) de cómo se hace (la estrategia/canal concreto). Esto cumple el principio abierto/cerrado — se pueden agregar nuevas estrategias de compatibilidad o nuevos canales de notificación (por ejemplo, CompatibilidadPorEdad o NotificacionWhatsApp) sin modificar las clases existentes, solo creando una nueva implementación de la interfaz correspondiente.
 
 ## Modelo actualizado:
+
+<img width="1600" height="885" alt="WhatsApp Image 2026-08-16 at 11 12 43 AM" src="https://github.com/user-attachments/assets/3216d2e4-a0b8-4c99-ab1b-c6679f69eefc" />
