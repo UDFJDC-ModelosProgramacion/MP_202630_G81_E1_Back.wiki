@@ -12,7 +12,7 @@
 - **David Santiago Cruz** – 20242020152
 - **Eddie Santiago Rondon Capera** – 20251020108
 - **Samuel Leonardo Acosta Cruz** – 20242020156
-- **[NOMBRE DEL INTEGRANTE 5]** – [CÓDIGO]
+- **Oscar Santiago Montoya Amaya** – 20212020076
 
 ### Líder del equipo
 
