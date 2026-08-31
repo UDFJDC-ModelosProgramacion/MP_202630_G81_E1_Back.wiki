@@ -1,0 +1,78 @@
+<table>
+  <thead>
+    <tr>
+      <th>Entidad</th>
+      <th>Responsable de la implementación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>refugio</td>
+      <td rowspan="4"><b>David Santiago Cruz</b></td>
+    </tr>
+    <tr>
+      <td>mascota</td>
+    </tr>
+    <tr>
+      <td>veterinario</td>
+    </tr>
+    <tr>
+      <td>seguimiento</td>
+    </tr>
+    <tr>
+      <td>fotografia</td>
+      <td rowspan="4"><b>Samuel Leonardo Acosta Cruz</b></td>
+    </tr>
+    <tr>
+      <td>eventovida</td>
+    </tr>
+    <tr>
+      <td>historialexito</td>
+    </tr>
+    <tr>
+      <td>mensaje</td>
+    </tr>
+    <tr>
+      <td>actualizacion</td>
+      <td rowspan="4"><b>Eddie Santiago Rondon Capera</b></td>
+    </tr>
+    <tr>
+      <td>resena</td>
+    </tr>
+    <tr>
+      <td>notificacion</td>
+    </tr>
+    <tr>
+      <td>eventomedico</td>
+    </tr>
+    <tr>
+      <td>registrovacunacion</td>
+      <td rowspan="4"><b>Oscar Santiago Montoya Amaya</b></td>
+    </tr>
+    <tr>
+      <td>vacuna</td>
+    </tr>
+    <tr>
+      <td>canalnotificacion</td>
+    </tr>
+    <tr>
+      <td>adoptante</td>
+    </tr>
+    <tr>
+      <td>solicitudadopcion</td>
+      <td rowspan="5"><b>Cristian David Huertas Ríosn</b></td>
+    </tr>
+    <tr>
+      <td>adopcion</td>
+    </tr>
+    <tr>
+      <td>pruebaconvivencia</td>
+    </tr>
+    <tr>
+      <td>retorno</td>
+    </tr>
+    <tr>
+      <td>estrategiacompatibilidad</td>
+    </tr>
+  </tbody>
+</table>
