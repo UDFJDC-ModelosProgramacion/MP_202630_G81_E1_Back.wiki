@@ -60,7 +60,7 @@
     </tr>
     <tr>
       <td>solicitudadopcion</td>
-      <td rowspan="5"><b>Cristian David Huertas Ríos</b></td>
+      <td rowspan="4"><b>Cristian David Huertas Ríos</b></td>
     </tr>
     <tr>
       <td>adopcion</td>
@@ -70,9 +70,6 @@
     </tr>
     <tr>
       <td>retorno</td>
-    </tr>
-    <tr>
-      <td>estrategiacompatibilidad</td>
     </tr>
   </tbody>
 </table>
