@@ -1,6 +1,6 @@
 # Reglas de negocio — Refugio, Mascota, Veterinario, Seguimiento
 
-> Responsable de las 4 entidades: **Cruz** (reemplaza por tu nombre completo si tu profesor lo pide así).
+> Responsable de las 4 entidades: **David Santiago Cruz Aroca**.
 > Estas reglas están implementadas y validadas en `RefugioService`, `MascotaService`, `VeterinarioService` y `SeguimientoService` (paquete `services`), lanzando `IllegalOperationException` o `EntityNotFoundException` según el caso.
 
 | Entidad/asociación | Método | Regla | Responsable |
