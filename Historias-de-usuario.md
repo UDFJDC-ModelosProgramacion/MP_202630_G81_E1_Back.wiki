@@ -23,3 +23,86 @@
 | HU19 | Formalizar una adopción | Como encargado del refugio quiero formalizar la adopción de una mascota y asignar un veterinario responsable para garantizar el seguimiento de su bienestar después de la adopción. | Cristian David Huertas Rios | |
 | HU20 | Gestionar pruebas de convivencia | Como adoptante quiero realizar una prueba de convivencia con una mascota durante un periodo determinado para evaluar nuestra adaptación mutua antes de concretar la adopción definitiva. | Cristian David Huertas Rios | |
 | HU21 | Registrar la devolución de una mascota | Como encargado del refugio quiero registrar la devolución de una mascota indicando el motivo y la descripción de la situación para actualizar su disponibilidad y conservar el historial de adopciones y retornos. | Cristian David Huertas Rios | |
+
+
+# Detalle de Historias de Usuario
+
+---
+
+## HU01 — Consultar galería de fotografías de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar la galería de fotografías de una mascota para conocer su apariencia antes de solicitar su adopción. |
+| **Criterios de aceptación** | - El sistema debe mostrar todas las fotografías registradas para la mascota seleccionada, indicando cuál es la fotografía principal.<br>- Si la mascota no existe, el sistema debe mostrar un mensaje de error indicando que la mascota no fue encontrada.<br>- Si la mascota no tiene fotografías registradas, el sistema debe informar que no hay fotografías disponibles.<br>- La fotografía marcada como principal debe mostrarse en primer lugar o resaltada dentro de la galería. |
+| **Mockup** | ![Mockup HU01](https://i.imgur.com/8vQyJ01.png) |
+
+---
+
+## HU02 — Gestionar fotografías de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como funcionario del refugio quiero agregar, editar y marcar como principal las fotografías de una mascota para mantener actualizada su ficha de publicación. |
+| **Criterios de aceptación** | - El sistema debe permitir agregar una nueva fotografía a una mascota existente, indicando su URL y una descripción opcional.<br>- El sistema debe permitir editar la URL y/o la descripción de una fotografía ya registrada.<br>- El sistema debe permitir marcar una fotografía como principal, quedando identificada como la fotografía representativa de la mascota.<br>- El sistema debe permitir eliminar una fotografía, validando previamente que la mascota asociada exista.<br>- Si se intenta gestionar una fotografía de una mascota que no existe, el sistema debe mostrar un mensaje de error. |
+| **Mockup** | ![Mockup HU02](https://i.imgur.com/3qH8p8L.png) |
+
+---
+
+## HU03 — Registrar eventos de vida de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como funcionario del refugio quiero registrar los eventos de vida de una mascota para llevar un historial de su desarrollo dentro del refugio. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar un evento de vida indicando tipo, fecha y descripción.<br>- El tipo de evento debe corresponder a uno de los valores permitidos (Nacimiento, Vacunación, Enfermedad, Adopción o Muerte); en caso contrario se debe mostrar un mensaje de error.<br>- La fecha del evento es obligatoria y no puede ser una fecha futura; en caso contrario el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- El sistema debe permitir editar un evento de vida existente, aplicando las mismas validaciones de tipo y fecha. |
+| **Mockup** | ![Mockup HU03](https://i.imgur.com/7wM2x9K.png) |
+
+---
+
+## HU04 — Consultar línea de tiempo de eventos de vida
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar la línea de tiempo de eventos de vida de una mascota para conocer su trayectoria antes de adoptarla. |
+| **Criterios de aceptación** | - El sistema debe mostrar los eventos de vida de una mascota ordenados cronológicamente.<br>- El sistema debe permitir filtrar los eventos por tipo de evento (Nacimiento, Vacunación, Enfermedad, Adopción, Muerte).<br>- El sistema debe permitir filtrar los eventos por un rango de fechas o por eventos posteriores a una fecha determinada.<br>- Si la mascota no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada. |
+| **Mockup** | ![Mockup HU04](https://i.imgur.com/4pQ7k2Z.png) |
+
+---
+
+## HU05 — Publicar historias de éxito de adopción
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como funcionario del refugio quiero publicar historias de éxito de mascotas adoptadas para promover el programa de adopción. |
+| **Criterios de aceptación** | - El sistema debe permitir crear una historia de éxito asociada a una mascota, indicando título y descripción.<br>- Solo se debe permitir crear una historia de éxito si la mascota existe y se encuentra en estado activo; en caso contrario se debe mostrar un mensaje de error.<br>- El sistema debe permitir editar el título y/o la descripción de una historia de éxito ya publicada.<br>- El sistema debe permitir eliminar una historia de éxito existente asociada a la mascota. |
+| **Mockup** | ![Mockup HU05](https://i.imgur.com/9rW5s3X.png) |
+
+---
+
+## HU06 — Consultar historias de éxito
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar las historias de éxito de mascotas adoptadas para inspirarme a adoptar. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado de historias de éxito registradas para una mascota, con su título, descripción y fecha.<br>- Si la mascota no existe o se encuentra inactiva, el sistema debe mostrar un mensaje de error indicando que no es posible consultar sus historias.<br>- Si la mascota no tiene historias de éxito registradas, el sistema debe informar que no hay historias disponibles. |
+| **Mockup** | ![Mockup HU06](https://i.imgur.com/2kL8m4N.png) |
+
+---
+
+## HU07 — Enviar y recibir mensajes sobre una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero enviar y recibir mensajes relacionados con una mascota para comunicarme con el refugio durante el proceso de adopción. |
+| **Criterios de aceptación** | - El sistema debe permitir a un adoptante enviar un mensaje relacionado con una mascota, indicando asunto y contenido.<br>- El sistema debe mostrar el listado de mensajes de un adoptante y el listado de mensajes asociados a una mascota específica.<br>- El sistema debe permitir editar un mensaje únicamente si aún no ha sido marcado como leído; en caso contrario debe mostrar un mensaje de error.<br>- El sistema debe validar que el mensaje pertenezca al adoptante que intenta modificarlo o eliminarlo; en caso contrario debe rechazar la operación. |
+| **Mockup** | ![Mockup HU07](https://i.imgur.com/6jN9p1Q.png) |
+
+---
+
+## HU08 — Marcar mensajes como leídos o no leídos
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero marcar mensajes como leídos o no leídos para organizar mi bandeja de mensajes. |
+| **Criterios de aceptación** | - El sistema debe permitir marcar un mensaje como leído.<br>- El sistema debe permitir marcar un mensaje como no leído.<br>- El sistema solo debe permitir estas acciones sobre mensajes que pertenezcan al adoptante autenticado; en caso contrario debe mostrar un mensaje de error.<br>- Un mensaje que ya fue marcado como leído no podrá ser eliminado; el sistema debe mostrar un mensaje de error si se intenta hacerlo. |
+| **Mockup** | ![Mockup HU08](https://i.imgur.com/1hB4v7R.png) |
