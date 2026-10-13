@@ -1,4 +1,4 @@
-# Definición de Historias de Usuario
+## ### # Definición de Historias de Usuario
 
 | ID | Nombre | Resumen | Detalla | Revisa |
 | :--- | :--- | :--- | :--- | :--- |
@@ -23,7 +23,12 @@
 | HU19 | Formalizar una adopción | Como encargado del refugio quiero formalizar la adopción de una mascota y asignar un veterinario responsable para garantizar el seguimiento de su bienestar después de la adopción. | Cristian David Huertas Rios | |
 | HU20 | Gestionar pruebas de convivencia | Como adoptante quiero realizar una prueba de convivencia con una mascota durante un periodo determinado para evaluar nuestra adaptación mutua antes de concretar la adopción definitiva. | Cristian David Huertas Rios | |
 | HU21 | Registrar la devolución de una mascota | Como encargado del refugio quiero registrar la devolución de una mascota indicando el motivo y la descripción de la situación para actualizar su disponibilidad y conservar el historial de adopciones y retornos. | Cristian David Huertas Rios | |
-
+| HU22 | Gestionar refugios | Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto. | David Santiago Cruz Aroca | |
+| HU23 | Consultar detalle de un refugio | Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas. | David Santiago Cruz Aroca | |
+| HU24 | Registrar una mascota | Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma. | David Santiago Cruz Aroca | |
+| HU25 | Consultar el catálogo de mascotas | Como visitante quiero consultar el listado de mascotas con su especie, edad, tamaño y estado para elegir una que se ajuste a mi hogar. | David Santiago Cruz Aroca | |
+| HU26 | Registrar veterinarios de un refugio | Como administrador quiero registrar los veterinarios de un refugio con su especialidad y disponibilidad para saber quién cuida a las mascotas. | David Santiago Cruz Aroca | |
+| HU27 | Programar y consultar seguimientos veterinarios | Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud. | David Santiago Cruz Aroca | |
 
 # Detalle de Historias de Usuario
 
