@@ -23,6 +23,14 @@
 | HU19 | Formalizar una adopción | Como encargado del refugio quiero formalizar la adopción de una mascota y asignar un veterinario responsable para garantizar el seguimiento de su bienestar después de la adopción. | Cristian David Huertas Rios | |
 | HU20 | Gestionar pruebas de convivencia | Como adoptante quiero realizar una prueba de convivencia con una mascota durante un periodo determinado para evaluar nuestra adaptación mutua antes de concretar la adopción definitiva. | Cristian David Huertas Rios | |
 | HU21 | Registrar la devolución de una mascota | Como encargado del refugio quiero registrar la devolución de una mascota indicando el motivo y la descripción de la situación para actualizar su disponibilidad y conservar el historial de adopciones y retornos. | Cristian David Huertas Rios | |
+| HU22 | Registrar actualizaciones de seguimiento de una mascota | Como funcionario del refugio quiero registrar actualizaciones sobre una mascota o un adoptante para dejar constancia de cambios relevantes durante el proceso de adopción. | Eddie Santiago Rondón Capera | |
+| HU23 | Consultar historial de actualizaciones | Como visitante quiero consultar el historial de actualizaciones de una mascota para conocer los cambios registrados antes de solicitar su adopción. | Eddie Santiago Rondón Capera | |
+| HU24 | Publicar una reseña sobre una mascota | Como adoptante quiero dejar una reseña calificando mi experiencia con una mascota o con el proceso de adopción para compartir mi opinión con otros usuarios. | Eddie Santiago Rondón Capera | |
+| HU25 | Consultar reseñas de una mascota | Como visitante quiero consultar las reseñas registradas sobre una mascota para conocer la experiencia de otros adoptantes antes de decidir adoptarla. | Eddie Santiago Rondón Capera | |
+| HU26 | Generar notificaciones del sistema | Como administrador quiero que el sistema genere notificaciones dirigidas a un adoptante a través de un canal determinado para mantenerlo informado sobre eventos relevantes del proceso de adopción. | Eddie Santiago Rondón Capera | |
+| HU27 | Gestionar notificaciones registradas | Como administrador quiero editar o eliminar una notificación ya registrada para corregir información incorrecta o descartar notificaciones que ya no aplican. | Eddie Santiago Rondón Capera | |
+| HU28 | Registrar eventos médicos de una mascota | Como funcionario del refugio quiero registrar los eventos médicos de una mascota, indicando diagnóstico y tratamiento, para llevar un control de su estado de salud. | Eddie Santiago Rondón Capera | |
+| HU29 | Consultar historial médico de una mascota | Como visitante quiero consultar el historial médico de una mascota para conocer su estado de salud antes de solicitar su adopción. | Eddie Santiago Rondón Capera | |
 
 
 # Detalle de Historias de Usuario
