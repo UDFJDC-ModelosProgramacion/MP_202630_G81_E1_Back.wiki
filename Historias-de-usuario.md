@@ -1,0 +1,25 @@
+# Definición de Historias de Usuario
+
+| ID | Nombre | Resumen | Detalla | Revisa |
+| :--- | :--- | :--- | :--- | :--- |
+| HU01 | Consultar galería de fotografías de una mascota | Como visitante quiero consultar la galería de fotografías de una mascota para conocer su apariencia antes de solicitar su adopción. | Samuel Leonardo Acosta Cruz | |
+| HU02 | Gestionar fotografías de una mascota | Como funcionario del refugio quiero agregar, editar y marcar como principal las fotografías de una mascota para mantener actualizada su ficha de publicación. | Samuel Leonardo Acosta Cruz | |
+| HU03 | Registrar eventos de vida de una mascota | Como funcionario del refugio quiero registrar los eventos de vida de una mascota para llevar un historial de su desarrollo dentro del refugio. | Samuel Leonardo Acosta Cruz | |
+| HU04 | Consultar línea de tiempo de eventos de vida | Como visitante quiero consultar la línea de tiempo de eventos de vida de una mascota para conocer su trayectoria antes de adoptarla. | Samuel Leonardo Acosta Cruz | |
+| HU05 | Publicar historias de éxito de adopción | Como funcionario del refugio quiero publicar historias de éxito de mascotas adoptadas para promover el programa de adopción. | Samuel Leonardo Acosta Cruz | |
+| HU06 | Consultar historias de éxito | Como visitante quiero consultar las historias de éxito de mascotas adoptadas para inspirarme a adoptar. | Samuel Leonardo Acosta Cruz | |
+| HU07 | Enviar y recibir mensajes sobre una mascota | Como adoptante quiero enviar y recibir mensajes relacionados con una mascota para comunicarme con el refugio durante el proceso de adopción. | Samuel Leonardo Acosta Cruz | |
+| HU08 | Marcar mensajes como leídos o no leídos | Como adoptante quiero marcar mensajes como leídos o no leídos para organizar mi bandeja de mensajes. | Samuel Leonardo Acosta Cruz | |
+| HU09 | Registrar adoptante | Como adoptante quiero registrarme en la plataforma con mis datos personales para poder solicitar la adopción de una mascota. | Oscar Santiago Montoya Amaya | Samuel Leonardo Acosta |
+| HU10 | Consultar y editar perfil de adoptante | Como adoptante quiero consultar y actualizar mis datos de perfil para mantener mi información de contacto vigente. | Oscar Santiago Montoya Amaya | |
+| HU11 | Listar adoptantes registrados | Como administrador quiero consultar el listado de adoptantes registrados para hacer seguimiento a quienes participan en los procesos de adopción. | Oscar Santiago Montoya Amaya | Samuel Leonardo Acosta |
+| HU12 | Consultar catálogo de vacunas | Como adoptante quiero consultar el listado de vacunas disponibles para conocer cuáles necesita una mascota. | Oscar Santiago Montoya Amaya | |
+| HU13 | Gestionar vacunas | Como administrador quiero crear, editar y eliminar vacunas del catálogo para mantener actualizada la información de vacunación. | Oscar Santiago Montoya Amaya | |
+| HU14 | Registrar vacunación de una mascota | Como administrador quiero registrar una vacuna aplicada a una mascota para llevar el control de su historial de vacunación. | Oscar Santiago Montoya Amaya | Samuel Leonardo Acosta |
+| HU15 | Consultar historial de vacunación | Como adoptante quiero consultar el historial de vacunación de una mascota para verificar que tenga sus vacunas al día antes de adoptarla. | Oscar Santiago Montoya Amaya | |
+| HU16 | Editar o eliminar registro de vacunación | Como administrador quiero corregir o eliminar un registro de vacunación para evitar datos erróneos en el historial de la mascota. | Oscar Santiago Montoya Amaya | |
+| HU17 | Consultar notificaciones | Como adoptante quiero consultar el listado de mis notificaciones para estar al tanto del estado de mis solicitudes y de las vacunas de mi mascota. | Oscar Santiago Montoya Amaya | |
+| HU18 | Gestionar solicitudes de adopción de mascotas | Como adoptante quiero registrar una solicitud de adopción para iniciar el proceso de evaluación y conocer si puedo adoptar la mascota seleccionada. | Cristian David Huertas Rios | |
+| HU19 | Formalizar una adopción | Como encargado del refugio quiero formalizar la adopción de una mascota y asignar un veterinario responsable para garantizar el seguimiento de su bienestar después de la adopción. | Cristian David Huertas Rios | |
+| HU20 | Gestionar pruebas de convivencia | Como adoptante quiero realizar una prueba de convivencia con una mascota durante un periodo determinado para evaluar nuestra adaptación mutua antes de concretar la adopción definitiva. | Cristian David Huertas Rios | |
+| HU21 | Registrar la devolución de una mascota | Como encargado del refugio quiero registrar la devolución de una mascota indicando el motivo y la descripción de la situación para actualizar su disponibilidad y conservar el historial de adopciones y retornos. | Cristian David Huertas Rios | |
