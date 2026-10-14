@@ -114,3 +114,39 @@
 | **Historia de Usuario** | Como adoptante quiero marcar mensajes como leídos o no leídos para organizar mi bandeja de mensajes. |
 | **Criterios de aceptación** | - El sistema debe permitir marcar un mensaje como leído.<br>- El sistema debe permitir marcar un mensaje como no leído.<br>- El sistema solo debe permitir estas acciones sobre mensajes que pertenezcan al adoptante autenticado; en caso contrario debe mostrar un mensaje de error.<br>- Un mensaje que ya fue marcado como leído no podrá ser eliminado; el sistema debe mostrar un mensaje de error si se intenta hacerlo. |
 | **Mockup** | ![Mockup HU08](https://github.com/user-attachments/assets/af999376-b213-4fda-80a8-e26a4286ea84) |
+
+---
+
+## HU18 — Gestionar solicitudes de adopción de mascotas
+
+| **Elemento** | **Descripción** |
+|---|---|
+| Gestionar solicitudes de adopción de mascotas | Como adoptante quiero registrar una solicitud de adopción para iniciar el proceso de evaluación y conocer si puedo adoptar la mascota seleccionada. |
+| Criterios de aceptación | 1. El sistema debe permitir al adoptante seleccionar una mascota disponible y registrar una solicitud de adopción.<br>2. La solicitud debe almacenar la fecha, el estado, el tipo de solicitud, las observaciones, el adoptante y la mascota asociada.<br>3. El sistema debe asignar un estado inicial a la solicitud, como Pendiente.<br>4. El sistema debe permitir consultar las solicitudes registradas y sus estados.<br>5. El sistema debe impedir que se registre una solicitud para una mascota que no esté disponible para adopción.<br>6. El sistema debe permitir actualizar el estado de la solicitud durante el proceso de evaluación. |
+
+---
+
+## HU19 — Formalizar una adopción
+
+| **Elemento** | **Descripción** |
+|---|---|
+| Formalizar una adopción | Como encargado del refugio quiero formalizar la adopción de una mascota y asignar un veterinario responsable para garantizar el seguimiento de su bienestar después de la adopción. |
+| Criterios de aceptación | 1. El sistema debe permitir formalizar una adopción a partir de una solicitud aprobada.<br>2. La adopción debe registrar la fecha, el estado, las observaciones, la solicitud de origen y el veterinario responsable.<br>3. El sistema debe impedir la formalización de una adopción si la solicitud no ha sido aprobada.<br>4. El sistema debe actualizar el estado de la mascota para indicar que se encuentra adoptada, de acuerdo con las reglas del proceso.<br>5. El sistema debe conservar la relación entre la solicitud y la adopción correspondiente.<br>6. El sistema debe permitir consultar la información de la adopción y su estado actual. |
+
+---
+
+## HU20 — Gestionar pruebas de convivencia
+
+| **Elemento** | **Descripción** |
+|---|---|
+| Gestionar pruebas de convivencia | Como adoptante quiero realizar una prueba de convivencia con una mascota durante un periodo determinado para evaluar nuestra adaptación mutua antes de concretar la adopción definitiva. |
+| Criterios de aceptación | 1. El sistema debe permitir registrar una prueba de convivencia asociada a una solicitud de adopción.<br>2. La prueba debe almacenar la fecha de inicio, la fecha de finalización prevista, la duración, el estado y las observaciones.<br>3. El sistema debe verificar que la fecha de finalización sea posterior a la fecha de inicio y que la duración sea coherente con ambas fechas.<br>4. El sistema debe permitir consultar el estado de la prueba y el periodo establecido.<br>5. Al finalizar la prueba, el sistema debe permitir registrar su resultado para determinar si el proceso puede continuar hacia la adopción definitiva.<br>6. Si el adoptante decide no continuar, el sistema debe permitir registrar la finalización sin éxito y gestionar la disponibilidad de la mascota según las reglas del refugio. |
+
+---
+
+## HU21 — Registrar la devolución de una mascota
+
+| **Elemento** | **Descripción** |
+|---|---|
+| Registrar la devolución de una mascota | Como encargado del refugio quiero registrar la devolución de una mascota indicando el motivo y la descripción de la situación para actualizar su disponibilidad y conservar el historial de adopciones y retornos. |
+| Criterios de aceptación | 1. El sistema debe permitir registrar una devolución asociada a una adopción existente.<br>2. El registro debe almacenar la fecha, el motivo, la descripción y si la mascota es compatible con una futura readopción.<br>3. El sistema debe exigir que se indique un motivo para la devolución.<br>4. El sistema debe actualizar el estado de la adopción y de la mascota según las reglas del refugio y el resultado de la evaluación del retorno.<br>5. El sistema debe conservar el historial de la adopción y su devolución, sin eliminar los registros anteriores.<br>6. El sistema debe permitir consultar la información de la devolución y utilizarla para evaluar la futura disponibilidad de la mascota. |
