@@ -150,3 +150,83 @@
 |---|---|
 | Registrar la devolución de una mascota | Como encargado del refugio quiero registrar la devolución de una mascota indicando el motivo y la descripción de la situación para actualizar su disponibilidad y conservar el historial de adopciones y retornos. |
 | Criterios de aceptación | 1. El sistema debe permitir registrar una devolución asociada a una adopción existente.<br>2. El registro debe almacenar la fecha, el motivo, la descripción y si la mascota es compatible con una futura readopción.<br>3. El sistema debe exigir que se indique un motivo para la devolución.<br>4. El sistema debe actualizar el estado de la adopción y de la mascota según las reglas del refugio y el resultado de la evaluación del retorno.<br>5. El sistema debe conservar el historial de la adopción y su devolución, sin eliminar los registros anteriores.<br>6. El sistema debe permitir consultar la información de la devolución y utilizarla para evaluar la futura disponibilidad de la mascota. |
+
+
+
+## HU22 — Registrar actualizaciones de seguimiento de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como funcionario del refugio quiero registrar actualizaciones sobre una mascota o un adoptante para dejar constancia de cambios relevantes durante el proceso de adopción. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar una actualización indicando tipo, descripción, fecha y, opcionalmente, un archivo adjunto.<br>- El tipo de actualización es obligatorio; si se envía vacío, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La actualización debe estar asociada a una mascota existente; si la mascota indicada no existe, el sistema debe mostrar un mensaje de error.<br>- La asociación con un adoptante es opcional, pero si se indica un adoptante que no existe, el sistema debe mostrar un mensaje de error.<br>- El sistema debe permitir editar el tipo, la descripción, el archivo adjunto y la fecha de una actualización existente, aplicando las mismas validaciones. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/fdba17a7-c17c-430f-ba12-cce90ea066d9" /> |
+
+---
+
+## HU23 — Consultar historial de actualizaciones
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar el historial de actualizaciones de una mascota para conocer los cambios registrados antes de solicitar su adopción. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado completo de actualizaciones registradas.<br>- El sistema debe permitir filtrar las actualizaciones por tipo.<br>- El sistema debe permitir consultar las actualizaciones asociadas a una mascota específica.<br>- El sistema debe permitir consultar las actualizaciones asociadas a un adoptante específico.<br>- Si se consulta una actualización puntual con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/06e8ca9c-0ec8-4653-bb3d-7133f4f1ca83" /> |
+
+---
+
+## HU24 — Publicar una reseña sobre una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero dejar una reseña calificando mi experiencia con una mascota o con el proceso de adopción para compartir mi opinión con otros usuarios. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar una reseña indicando calificación, comentario y fecha.<br>- La calificación debe estar entre 1 y 5; en caso contrario el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La reseña debe estar asociada a una mascota existente; si la mascota indicada no existe, el sistema debe mostrar un mensaje de error.<br>- La asociación con un adoptante es opcional, pero si se indica un adoptante que no existe, el sistema debe mostrar un mensaje de error.<br>- El sistema debe permitir editar la calificación y el comentario de una reseña existente, aplicando las mismas validaciones. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/60c3966a-3932-4daf-a11a-e7f339ee7f16" /> |
+
+---
+
+## HU25 — Consultar reseñas de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar las reseñas registradas sobre una mascota para conocer la experiencia de otros adoptantes antes de decidir adoptarla. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado de reseñas registradas para una mascota.<br>- El sistema debe permitir filtrar las reseñas por calificación.<br>- El sistema debe permitir consultar las reseñas asociadas a un adoptante específico.<br>- Si la mascota no tiene reseñas registradas, el sistema debe informar que no hay reseñas disponibles.<br>- Si se consulta una reseña puntual con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/fdb033a8-cbd6-4e04-93af-de789b4a2027" /> |
+
+---
+
+## HU26 — Generar notificaciones del sistema
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero que el sistema genere notificaciones dirigidas a un adoptante a través de un canal determinado para mantenerlo informado sobre eventos relevantes del proceso de adopción. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar una notificación indicando tipo, mensaje, fecha y canal (por ejemplo, correo electrónico, SMS o notificación push).<br>- El canal de la notificación es obligatorio; si se envía vacío, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La notificación debe estar asociada a una mascota existente; si la mascota indicada no existe, el sistema debe mostrar un mensaje de error.<br>- La asociación con un adoptante es opcional, pero si se indica un adoptante que no existe, el sistema debe mostrar un mensaje de error. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/93334839-df5b-4b98-bafb-91212d0734f0" /> |
+
+---
+
+## HU27 — Gestionar notificaciones registradas
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero editar o eliminar una notificación ya registrada para corregir información incorrecta o descartar notificaciones que ya no aplican. |
+| **Criterios de aceptación** | - El sistema debe permitir editar el tipo, mensaje, fecha y canal de una notificación existente, aplicando las mismas validaciones del registro.<br>- El sistema debe permitir eliminar una notificación existente.<br>- Si se intenta editar o eliminar una notificación con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada.<br>- El sistema debe permitir filtrar las notificaciones registradas por canal, por mascota y por adoptante. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/a66f1ab1-ae50-40dc-909e-f0a7823af7e3" /> |
+
+---
+
+## HU28 — Registrar eventos médicos de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como funcionario del refugio quiero registrar los eventos médicos de una mascota, indicando diagnóstico y tratamiento, para llevar un control de su estado de salud. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar un evento médico indicando fecha, descripción, diagnóstico y tratamiento.<br>- El diagnóstico es obligatorio; si se envía vacío, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- El evento médico debe estar asociado a una mascota existente; si la mascota indicada no existe, el sistema debe mostrar un mensaje de error.<br>- El sistema debe permitir editar la descripción, el diagnóstico y el tratamiento de un evento médico existente, aplicando las mismas validaciones. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/aaafa653-465c-4546-8b47-0a69b2174204" /> |
+
+---
+
+## HU29 — Consultar historial médico de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar el historial médico de una mascota para conocer su estado de salud antes de solicitar su adopción. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado de eventos médicos registrados para una mascota.<br>- El sistema debe permitir filtrar los eventos médicos por diagnóstico.<br>- Si la mascota no tiene eventos médicos registrados, el sistema debe informar que no hay eventos disponibles.<br>- Si se consulta un evento médico puntual con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada. |
+| **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/382a1a40-04be-41d5-89ec-41ea17131ef0" /> |
