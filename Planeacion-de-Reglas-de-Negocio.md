@@ -68,3 +68,33 @@
 | SeguimientoEntity | Delete | No se puede eliminar un seguimiento que ya esté en estado "Completado" (se conserva el historial médico) | Cruz |
 > Responsable de las 4 entidades: **David Santiago Cruz Aroca**
 > Estas reglas están implementadas y validadas en `RefugioService`, `MascotaService`, `VeterinarioService` y `SeguimientoService` (paquete `services`), lanzando `IllegalOperationException` o `EntityNotFoundException` según el caso.
+
+
+| Entidad | Metodo | Regla | Responsable |
+|---|---|---|---|
+| ActualizacionEntity | Create | El tipo no puede ser nulo ni vacio | Rondon |
+| ActualizacionEntity | Create | La mascota asociada debe existir | Rondon |
+| ActualizacionEntity | Create | Si se asocia un adoptante, este debe existir | Rondon |
+| ActualizacionEntity | Update | La actualizacion a modificar debe existir | Rondon |
+| ActualizacionEntity | Update | Se validan las mismas reglas que en la creacion (tipo, mascota, adoptante) | Rondon |
+| ActualizacionEntity | Delete | La actualizacion a eliminar debe existir | Rondon |
+| ResenaEntity | Create | La calificacion debe estar entre 1 y 5 | Rondon |
+| ResenaEntity | Create | La mascota asociada debe existir | Rondon |
+| ResenaEntity | Create | Si se asocia un adoptante, este debe existir | Rondon |
+| ResenaEntity | Update | La resena a modificar debe existir | Rondon |
+| ResenaEntity | Update | Se validan las mismas reglas que en la creacion (calificacion, mascota, adoptante) | Rondon |
+| ResenaEntity | Delete | La resena a eliminar debe existir | Rondon |
+| NotificacionEntity | Create | El canal no puede ser nulo ni vacio | Rondon |
+| NotificacionEntity | Create | La mascota asociada debe existir | Rondon |
+| NotificacionEntity | Create | Si se asocia un adoptante, este debe existir | Rondon |
+| NotificacionEntity | Update | La notificacion a modificar debe existir | Rondon |
+| NotificacionEntity | Update | Se validan las mismas reglas que en la creacion (canal, mascota, adoptante) | Rondon |
+| NotificacionEntity | Delete | La notificacion a eliminar debe existir | Rondon |
+| EventoMedicoEntity | Create | El diagnostico no puede ser nulo ni vacio | Rondon |
+| EventoMedicoEntity | Create | La mascota asociada debe existir | Rondon |
+| EventoMedicoEntity | Update | El evento medico a modificar debe existir | Rondon |
+| EventoMedicoEntity | Update | Se validan las mismas reglas que en la creacion (diagnostico, mascota) | Rondon |
+| EventoMedicoEntity | Delete | El evento medico a eliminar debe existir | Rondon |
+
+> Responsable de las 4 entidades: **Eddie Santiago Rondon Capera**
+> Estas reglas estan implementadas y validadas en `ActualizacionService`, `ResenaService`, `NotificacionService` y `EventoMedicoService` (paquete `services`), lanzando `IllegalOperationException` o `EntityNotFoundException` segun el caso.
