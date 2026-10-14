@@ -38,3 +38,38 @@
 ## Nota sobre asociaciones muchos a muchos
 
 Las 4 entidades asignadas (Refugio, Mascota, Veterinario, Seguimiento) solo tienen relaciones **uno a muchos / muchos a uno** entre sí (Refugio–Mascota, Refugio–Veterinario, Mascota–Seguimiento, Veterinario–Seguimiento). No hay ninguna asociación muchos a muchos entre estas 4 entidades, por lo que no aplica una fila adicional de "asociación" en la tabla para ellas.
+
+# Reglas de negocio — Actualizacion, Resena, Notificacion, EventoMedico
+
+> Responsable de las 4 entidades: **Eddie Santiago Rondon Capera**.
+> Estas reglas estan implementadas y validadas en `ActualizacionService`, `ResenaService`, `NotificacionService` y `EventoMedicoService` (paquete `services`), lanzando `IllegalOperationException` o `EntityNotFoundException` segun el caso.
+
+| Entidad/asociacion | Metodo | Regla | Responsable |
+|---|---|---|---|
+| ActualizacionEntity | Create | El tipo no puede ser nulo ni vacio | Rondon |
+| ActualizacionEntity | Create | La mascota asociada debe existir | Rondon |
+| ActualizacionEntity | Create | Si se asocia un adoptante, este debe existir | Rondon |
+| ActualizacionEntity | Update | La actualizacion a actualizar debe existir | Rondon |
+| ActualizacionEntity | Update | Se validan las mismas reglas que en la creacion (tipo, mascota, adoptante) | Rondon |
+| ActualizacionEntity | Delete | La actualizacion a eliminar debe existir | Rondon |
+| ResenaEntity | Create | La calificacion debe estar entre 1 y 5 | Rondon |
+| ResenaEntity | Create | La mascota asociada debe existir | Rondon |
+| ResenaEntity | Create | Si se asocia un adoptante, este debe existir | Rondon |
+| ResenaEntity | Update | La resena a actualizar debe existir | Rondon |
+| ResenaEntity | Update | Se validan las mismas reglas que en la creacion (calificacion, mascota, adoptante) | Rondon |
+| ResenaEntity | Delete | La resena a eliminar debe existir | Rondon |
+| NotificacionEntity | Create | El canal no puede ser nulo ni vacio | Rondon |
+| NotificacionEntity | Create | La mascota asociada debe existir | Rondon |
+| NotificacionEntity | Create | Si se asocia un adoptante, este debe existir | Rondon |
+| NotificacionEntity | Update | La notificacion a actualizar debe existir | Rondon |
+| NotificacionEntity | Update | Se validan las mismas reglas que en la creacion (canal, mascota, adoptante) | Rondon |
+| NotificacionEntity | Delete | La notificacion a eliminar debe existir | Rondon |
+| EventoMedicoEntity | Create | El diagnostico no puede ser nulo ni vacio | Rondon |
+| EventoMedicoEntity | Create | La mascota asociada debe existir | Rondon |
+| EventoMedicoEntity | Update | El evento medico a actualizar debe existir | Rondon |
+| EventoMedicoEntity | Update | Se validan las mismas reglas que en la creacion (diagnostico, mascota) | Rondon |
+| EventoMedicoEntity | Delete | El evento medico a eliminar debe existir | Rondon |
+
+## Nota sobre asociaciones muchos a muchos
+
+Las 4 entidades asignadas (Actualizacion, Resena, Notificacion, EventoMedico) solo tienen relaciones **muchos a uno** hacia Mascota y, en 3 de los 4 casos, hacia Adoptante (Mascota–Actualizacion, Adoptante–Actualizacion, Mascota–Resena, Adoptante–Resena, Mascota–Notificacion, Adoptante–Notificacion, Mascota–EventoMedico). No hay ninguna asociacion muchos a muchos entre estas 4 entidades ni con las demas del sistema, por lo que no aplica una fila adicional de "asociacion" en la tabla para ellas.
