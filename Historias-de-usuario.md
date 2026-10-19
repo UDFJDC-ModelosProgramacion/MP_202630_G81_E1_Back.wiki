@@ -31,12 +31,12 @@
 | HU27 | Gestionar notificaciones registradas | Como administrador quiero editar o eliminar una notificación ya registrada para corregir información incorrecta o descartar notificaciones que ya no aplican. | Eddie Santiago Rondón Capera | |
 | HU28 | Registrar eventos médicos de una mascota | Como funcionario del refugio quiero registrar los eventos médicos de una mascota, indicando diagnóstico y tratamiento, para llevar un control de su estado de salud. | Eddie Santiago Rondón Capera | |
 | HU29 | Consultar historial médico de una mascota | Como visitante quiero consultar el historial médico de una mascota para conocer su estado de salud antes de solicitar su adopción. | Eddie Santiago Rondón Capera | |
-HU30	Gestionar refugios	Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto.	David Santiago Cruz Aroca	
-HU31	Consultar detalle de un refugio	Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas.	David Santiago Cruz Aroca	
-HU32	Registrar una mascota	Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma.	David Santiago Cruz Aroca	
-HU33	Consultar el catálogo de mascotas	Como visitante quiero consultar el listado de mascotas con su especie, edad, tamaño y estado para elegir una que se ajuste a mi hogar.	David Santiago Cruz Aroca	
-HU34	Registrar veterinarios de un refugio	Como administrador quiero registrar los veterinarios de un refugio con su especialidad y disponibilidad para saber quién cuida a las mascotas.	David Santiago Cruz Aroca	
-HU35	Programar y consultar seguimientos veterinarios	Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud.	David Santiago Cruz Aroca
+| HU30 | Gestionar refugios | Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto. | David Santiago Cruz Aroca | |
+| HU31 | Consultar detalle de un refugio | Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas. | David Santiago Cruz Aroca | |
+| HU32 | Registrar una mascota | Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma. | David Santiago Cruz Aroca | |
+| HU33 | Consultar el catálogo de mascotas | Como visitante quiero consultar el listado de mascotas con su especie, edad, tamaño y estado para elegir una que se ajuste a mi hogar. | David Santiago Cruz Aroca | |
+| HU34 | Registrar veterinarios de un refugio | Como administrador quiero registrar los veterinarios de un refugio con su especialidad y disponibilidad para saber quién cuida a las mascotas. | David Santiago Cruz Aroca | |
+| HU35 | Programar y consultar seguimientos veterinarios | Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud. | David Santiago Cruz Aroca | |
 
 # Detalle de Historias de Usuario
 
@@ -235,3 +235,61 @@ HU35	Programar y consultar seguimientos veterinarios	Como veterinario quiero pro
 | **Historia de Usuario** | Como visitante quiero consultar el historial médico de una mascota para conocer su estado de salud antes de solicitar su adopción. |
 | **Criterios de aceptación** | - El sistema debe mostrar el listado de eventos médicos registrados para una mascota.<br>- El sistema debe permitir filtrar los eventos médicos por diagnóstico.<br>- Si la mascota no tiene eventos médicos registrados, el sistema debe informar que no hay eventos disponibles.<br>- Si se consulta un evento médico puntual con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada. |
 | **Mockup** | <img width="1024" height="449" alt="image" src="https://github.com/user-attachments/assets/382a1a40-04be-41d5-89ec-41ea17131ef0" /> |
+
+## HU30 — Gestionar refugios
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar un refugio con nombre, ciudad, dirección, teléfono, correo y descripción.<br>- El sistema debe permitir editar los datos de un refugio existente.<br>- Si se intenta editar un refugio con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado. |
+| **Mockup** | [pendiente: agregar imagen] |
+
+---
+
+## HU31 — Consultar detalle de un refugio
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas. |
+| **Criterios de aceptación** | - El sistema debe mostrar nombre, ciudad, dirección, teléfono y correo del refugio.<br>- El sistema debe mostrar el listado de mascotas registradas en ese refugio.<br>- Si el refugio no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado.<br>- Si el refugio no tiene mascotas, el sistema debe informar que no hay mascotas registradas. |
+| **Mockup** | [pendiente: agregar imagen] |
+
+---
+
+## HU32 — Registrar una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar una mascota indicando nombre, especie, raza, edad, sexo, tamaño, temperamento y estado.<br>- El nombre y la especie son obligatorios; si se envían vacíos, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La edad no puede ser negativa.<br>- El estado debe ser "Disponible", "En proceso de adopcion" o "Adoptado"; en caso contrario el sistema debe mostrar un mensaje de error.<br>- Si se asocia un refugio, este debe existir; si no existe, el sistema debe mostrar un mensaje de error.<br>- No se puede eliminar una mascota que tenga seguimientos veterinarios registrados; el sistema debe mostrar un mensaje de error. |
+| **Mockup** | [pendiente: agregar imagen] |
+
+---
+
+## HU33 — Consultar el catálogo de mascotas
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como visitante quiero consultar el listado de mascotas con su especie, edad, tamaño y estado para elegir una que se ajuste a mi hogar. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado de mascotas con nombre, especie, edad, tamaño y estado.<br>- El sistema debe permitir consultar el detalle de una mascota.<br>- Si se consulta una mascota con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada.<br>- Si no hay mascotas registradas, el sistema debe informar que no hay mascotas disponibles. |
+| **Mockup** | [pendiente: agregar imagen] |
+
+---
+
+## HU34 — Registrar veterinarios de un refugio
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero registrar los veterinarios de un refugio con su especialidad y disponibilidad para saber quién cuida a las mascotas. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar un veterinario indicando nombre, teléfono, correo, especialidad y disponibilidad.<br>- El veterinario debe quedar asociado a un refugio; si el refugio no existe, el sistema debe mostrar un mensaje de error.<br>- El sistema debe mostrar el listado de veterinarios registrados.<br>- Si se consulta un veterinario con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado. |
+| **Mockup** | [pendiente: agregar imagen] |
+
+---
+
+## HU35 — Programar y consultar seguimientos veterinarios
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar un seguimiento indicando fecha de asignación, próxima cita, observación y estado.<br>- La fecha de asignación es obligatoria; si falta, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La próxima cita no puede ser anterior a la fecha de asignación.<br>- El seguimiento debe estar asociado a una mascota y a un veterinario que existan; en caso contrario el sistema debe mostrar un mensaje de error.<br>- No se puede modificar ni eliminar un seguimiento en estado "Completado"; el sistema debe mostrar un mensaje de error. |
+| **Mockup** | [pendiente: agregar imagen] |
