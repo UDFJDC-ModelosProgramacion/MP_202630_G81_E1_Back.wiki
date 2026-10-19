@@ -31,7 +31,12 @@
 | HU27 | Gestionar notificaciones registradas | Como administrador quiero editar o eliminar una notificación ya registrada para corregir información incorrecta o descartar notificaciones que ya no aplican. | Eddie Santiago Rondón Capera | |
 | HU28 | Registrar eventos médicos de una mascota | Como funcionario del refugio quiero registrar los eventos médicos de una mascota, indicando diagnóstico y tratamiento, para llevar un control de su estado de salud. | Eddie Santiago Rondón Capera | |
 | HU29 | Consultar historial médico de una mascota | Como visitante quiero consultar el historial médico de una mascota para conocer su estado de salud antes de solicitar su adopción. | Eddie Santiago Rondón Capera | |
-
+HU30	Gestionar refugios	Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto.	David Santiago Cruz Aroca	
+HU31	Consultar detalle de un refugio	Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas.	David Santiago Cruz Aroca	
+HU32	Registrar una mascota	Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma.	David Santiago Cruz Aroca	
+HU33	Consultar el catálogo de mascotas	Como visitante quiero consultar el listado de mascotas con su especie, edad, tamaño y estado para elegir una que se ajuste a mi hogar.	David Santiago Cruz Aroca	
+HU34	Registrar veterinarios de un refugio	Como administrador quiero registrar los veterinarios de un refugio con su especialidad y disponibilidad para saber quién cuida a las mascotas.	David Santiago Cruz Aroca	
+HU35	Programar y consultar seguimientos veterinarios	Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud.	David Santiago Cruz Aroca
 
 # Detalle de Historias de Usuario
 
