@@ -242,7 +242,7 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar un refugio con nombre, ciudad, dirección, teléfono, correo y descripción.<br>- El sistema debe permitir editar los datos de un refugio existente.<br>- Si se intenta editar un refugio con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado. |
-| **Mockup** | <img width="1024" height="700" alt="HU30 Gestionar refugios@1x" src="https://github.com/user-attachments/assets/c9480324-0d94-4302-affb-9d46e8f573fd" /> |
+| **Mockup** | <img width="1024" height="449" alt="HU30 Gestionar refugios@1x" src="https://github.com/user-attachments/assets/c9480324-0d94-4302-affb-9d46e8f573fd" /> |
 
 ---
 
@@ -252,7 +252,8 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas. |
 | **Criterios de aceptación** | - El sistema debe mostrar nombre, ciudad, dirección, teléfono y correo del refugio.<br>- El sistema debe mostrar el listado de mascotas registradas en ese refugio.<br>- Si el refugio no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado.<br>- Si el refugio no tiene mascotas, el sistema debe informar que no hay mascotas registradas. |
-| **Mockup** | [pendiente: agregar imagen] |
+| **Mockup** | <img width="1024" height="449" alt="HU31 Detalle de un refugio@2x" src="https://github.com/user-attachments/assets/8e9e3999-07c0-442f-991c-29d9e2646eb9" /> |
+
 
 ---
 
