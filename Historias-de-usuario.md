@@ -242,9 +242,7 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar un refugio con nombre, ciudad, dirección, teléfono, correo y descripción.<br>- El sistema debe permitir editar los datos de un refugio existente.<br>- Si se intenta editar un refugio con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado. |
-| **Mockup** |  
-<img width="1024" height="700" alt="HU30 Gestionar refugios@1x" src="https://github.com/user-attachments/assets/c9480324-0d94-4302-affb-9d46e8f573fd" />
-|
+| **Mockup** | <img width="1024" height="700" alt="HU30 Gestionar refugios@1x" src="https://github.com/user-attachments/assets/c9480324-0d94-4302-affb-9d46e8f573fd" /> |
 
 ---
 
@@ -264,7 +262,7 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar una mascota indicando nombre, especie, raza, edad, sexo, tamaño, temperamento y estado.<br>- El nombre y la especie son obligatorios; si se envían vacíos, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La edad no puede ser negativa.<br>- El estado debe ser "Disponible", "En proceso de adopcion" o "Adoptado"; en caso contrario el sistema debe mostrar un mensaje de error.<br>- Si se asocia un refugio, este debe existir; si no existe, el sistema debe mostrar un mensaje de error.<br>- No se puede eliminar una mascota que tenga seguimientos veterinarios registrados; el sistema debe mostrar un mensaje de error. |
-| **Mockup** | [pendiente: agregar imagen] |
+| **Mockup** | <img width="2048" height="1400" alt="HU31 Detalle de un refugio@2x" src="https://github.com/user-attachments/assets/8e9e3999-07c0-442f-991c-29d9e2646eb9" /> |
 
 ---
 
