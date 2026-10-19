@@ -252,7 +252,9 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como visitante quiero consultar los datos de un refugio y las mascotas que tiene registradas para saber dónde puedo ir a conocerlas. |
 | **Criterios de aceptación** | - El sistema debe mostrar nombre, ciudad, dirección, teléfono y correo del refugio.<br>- El sistema debe mostrar el listado de mascotas registradas en ese refugio.<br>- Si el refugio no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado.<br>- Si el refugio no tiene mascotas, el sistema debe informar que no hay mascotas registradas. |
-| **Mockup** | <img width="1024" height="449" alt="HU31 Detalle de un refugio@2x" src="https://github.com/user-attachments/assets/8e9e3999-07c0-442f-991c-29d9e2646eb9" /> |
+| **Mockup** | <img width="1024" height="449" alt="HU31_Detalle_de_un_refugio" src="https://github.com/user-attachments/assets/7e3165c5-f950-41d8-8a47-c1485593026f" /> |
+
+
 
 
 ---
@@ -263,7 +265,7 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como funcionario del refugio quiero registrar una mascota con su nombre, especie, edad y estado para que quede publicada en la plataforma. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar una mascota indicando nombre, especie, raza, edad, sexo, tamaño, temperamento y estado.<br>- El nombre y la especie son obligatorios; si se envían vacíos, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La edad no puede ser negativa.<br>- El estado debe ser "Disponible", "En proceso de adopcion" o "Adoptado"; en caso contrario el sistema debe mostrar un mensaje de error.<br>- Si se asocia un refugio, este debe existir; si no existe, el sistema debe mostrar un mensaje de error.<br>- No se puede eliminar una mascota que tenga seguimientos veterinarios registrados; el sistema debe mostrar un mensaje de error. |
-| **Mockup** | <img width="2048" height="1400" alt="HU31 Detalle de un refugio@2x" src="https://github.com/user-attachments/assets/8e9e3999-07c0-442f-991c-29d9e2646eb9" /> |
+| **Mockup** | <img width="1024" height="449" alt="HU32 Registrar una mascota@1x" src="https://github.com/user-attachments/assets/51595b86-441c-4c8f-ad96-b207c1e980e8" /> |
 
 ---
 
@@ -273,7 +275,7 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como visitante quiero consultar el listado de mascotas con su especie, edad, tamaño y estado para elegir una que se ajuste a mi hogar. |
 | **Criterios de aceptación** | - El sistema debe mostrar el listado de mascotas con nombre, especie, edad, tamaño y estado.<br>- El sistema debe permitir consultar el detalle de una mascota.<br>- Si se consulta una mascota con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrada.<br>- Si no hay mascotas registradas, el sistema debe informar que no hay mascotas disponibles. |
-| **Mockup** | [pendiente: agregar imagen] |
+| **Mockup** | <img width="1024" height="449" alt="HU33 Catálogo de mascotas@1x" src="https://github.com/user-attachments/assets/86d493ce-b8a3-4f91-ac62-f1ec6a69ee5e" /> |
 
 ---
 
@@ -283,7 +285,7 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como administrador quiero registrar los veterinarios de un refugio con su especialidad y disponibilidad para saber quién cuida a las mascotas. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar un veterinario indicando nombre, teléfono, correo, especialidad y disponibilidad.<br>- El veterinario debe quedar asociado a un refugio; si el refugio no existe, el sistema debe mostrar un mensaje de error.<br>- El sistema debe mostrar el listado de veterinarios registrados.<br>- Si se consulta un veterinario con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado. |
-| **Mockup** | [pendiente: agregar imagen] |
+| **Mockup** |<img width="1024" height="449" alt="HU34 Registrar veterinarios@1x" src="https://github.com/user-attachments/assets/cd48f08e-0131-4183-b244-451b1f18bb42" /> |
 
 ---
 
@@ -293,4 +295,4 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar un seguimiento indicando fecha de asignación, próxima cita, observación y estado.<br>- La fecha de asignación es obligatoria; si falta, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La próxima cita no puede ser anterior a la fecha de asignación.<br>- El seguimiento debe estar asociado a una mascota y a un veterinario que existan; en caso contrario el sistema debe mostrar un mensaje de error.<br>- No se puede modificar ni eliminar un seguimiento en estado "Completado"; el sistema debe mostrar un mensaje de error. |
-| **Mockup** | [pendiente: agregar imagen] |
+| **Mockup** |<img width="1024" height="449" alt="HU35 Seguimientos veterinarios@1x" src="https://github.com/user-attachments/assets/97b07ae5-2758-424a-9d12-b73517c69929" /> |
