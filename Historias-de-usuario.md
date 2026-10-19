@@ -242,7 +242,9 @@
 | :--- | :--- |
 | **Historia de Usuario** | Como administrador quiero registrar y editar los datos de un refugio (nombre, ciudad, dirección, teléfono y correo) para mantener actualizada la información de contacto. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar un refugio con nombre, ciudad, dirección, teléfono, correo y descripción.<br>- El sistema debe permitir editar los datos de un refugio existente.<br>- Si se intenta editar un refugio con un id que no existe, el sistema debe mostrar un mensaje de error indicando que no fue encontrado. |
-| **Mockup** | [pendiente: agregar imagen] |
+| **Mockup** |  
+<img width="1024" height="700" alt="HU30 Gestionar refugios@1x" src="https://github.com/user-attachments/assets/c9480324-0d94-4302-affb-9d46e8f573fd" />
+|
 
 ---
 
