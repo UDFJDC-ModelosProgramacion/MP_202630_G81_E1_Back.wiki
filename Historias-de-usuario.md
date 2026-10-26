@@ -122,6 +122,96 @@
 
 ---
 
+## HU09 — Registrar adoptante
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero registrarme en la plataforma con mis datos personales para poder solicitar la adopción de una mascota. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar un adoptante ingresando sus datos personales.<br>- El sistema debe validar los campos obligatorios y mostrar un mensaje de error si falta alguno.<br>- El sistema no debe permitir registrar un adoptante con datos duplicados o inválidos; en ese caso debe mostrar un mensaje de error.<br>- El sistema debe mostrar un mensaje de confirmación y dirigir al usuario a su perfil cuando el registro se complete. |
+| **Mockup** | <img width="600" alt="Mockup HU09" src="https://github.com/user-attachments/assets/4d12f8c0-2971-4a0a-bd94-c32fbea2cc2d" /> |
+
+---
+
+## HU10 — Consultar y editar perfil de adoptante
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero consultar y actualizar mis datos de perfil para mantener mi información de contacto vigente. |
+| **Criterios de aceptación** | - El sistema debe permitir consultar los datos del perfil del adoptante autenticado.<br>- El sistema debe permitir editar los datos de contacto y guardar los cambios.<br>- El sistema debe validar los datos al guardar; si alguno es inválido, debe mostrar un mensaje de error y no guardar ningún cambio.<br>- El sistema debe permitir cancelar la edición conservando los datos originales. |
+| **Mockup** | <img width="600" alt="Mockup HU10" src="https://github.com/user-attachments/assets/b8e7afc3-069d-469c-a3c2-6d83f4ad0225" /> |
+
+---
+
+## HU11 — Listar adoptantes registrados
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero consultar el listado de adoptantes registrados para hacer seguimiento a quienes participan en los procesos de adopción. |
+| **Criterios de aceptación** | - El sistema debe permitir al administrador consultar el listado de adoptantes con sus datos principales.<br>- El sistema debe permitir acceder al detalle de un adoptante desde el listado.<br>- El sistema debe mostrar un mensaje cuando no existan adoptantes registrados.<br>- El sistema solo debe permitir esta consulta al administrador; en caso contrario debe mostrar un mensaje de error. |
+| **Mockup** | <img width="600" alt="Mockup HU11" src="https://github.com/user-attachments/assets/5af9ef92-716f-43cd-aca1-40deab159dae" /> |
+
+---
+
+## HU12 — Consultar catálogo de vacunas
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero consultar el listado de vacunas disponibles para conocer cuáles necesita una mascota. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado de vacunas con su nombre y datos principales.<br>- El sistema debe permitir consultar el detalle de una vacuna.<br>- El sistema debe mostrar un mensaje cuando no existan vacunas registradas.<br>- El sistema no debe ofrecer al adoptante las acciones de crear, editar ni eliminar vacunas. |
+| **Mockup** | <img width="600" alt="Mockup HU12" src="https://github.com/user-attachments/assets/e1e041e4-4590-42de-b5a4-e5b748204945" /> |
+
+---
+
+## HU13 — Gestionar vacunas
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero crear, editar y eliminar vacunas del catálogo para mantener actualizada la información de vacunación. |
+| **Criterios de aceptación** | - El sistema debe permitir al administrador crear una vacuna indicando sus datos obligatorios.<br>- El sistema debe permitir editar los datos de una vacuna existente.<br>- El sistema debe pedir confirmación antes de eliminar una vacuna.<br>- El sistema debe mostrar un mensaje de error con el motivo cuando rechace la operación. |
+| **Mockup** | <img width="600" alt="Mockup HU13" src="https://github.com/user-attachments/assets/2a5c4983-9764-47d6-9cd4-922f4d02c8fd" /> |
+
+---
+
+## HU14 — Registrar vacunación de una mascota
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero registrar una vacuna aplicada a una mascota para llevar el control de su historial de vacunación. |
+| **Criterios de aceptación** | - El sistema debe permitir registrar la aplicación de una vacuna a una mascota indicando la mascota, la vacuna y la fecha de aplicación.<br>- El sistema solo debe permitir el registro si la mascota y la vacuna existen; en caso contrario debe mostrar un mensaje de error.<br>- El sistema debe mostrar el nuevo registro en el historial de vacunación de la mascota.<br>- El sistema debe validar los campos obligatorios antes de enviar y permitir cancelar sin guardar. |
+| **Mockup** | <img width="600" alt="Mockup HU14" src="https://github.com/user-attachments/assets/c6f4d2f0-becd-4a70-ac3d-6537b6f16cdf" /> |
+
+---
+
+## HU15 — Consultar historial de vacunación
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero consultar el historial de vacunación de una mascota para verificar que tenga sus vacunas al día antes de adoptarla. |
+| **Criterios de aceptación** | - El sistema debe mostrar las vacunas aplicadas a la mascota con la fecha de cada aplicación, ordenadas por fecha.<br>- El sistema debe mostrar un mensaje cuando la mascota no tenga vacunas registradas.<br>- El sistema no debe permitir al adoptante modificar ni eliminar registros del historial.<br>- El sistema debe mostrar un mensaje de error si la mascota no existe. |
+| **Mockup** | <img width="600" alt="Mockup HU15" src="https://github.com/user-attachments/assets/56490573-49f3-493c-afa9-72c661941897" /> |
+
+---
+
+## HU16 — Editar o eliminar registro de vacunación
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como administrador quiero corregir o eliminar un registro de vacunación para evitar datos erróneos en el historial de la mascota. |
+| **Criterios de aceptación** | - El sistema debe permitir al administrador editar un registro de vacunación existente.<br>- El sistema debe pedir confirmación antes de eliminar un registro de vacunación.<br>- El sistema debe validar los datos al editar; si alguno es inválido, debe mostrar un mensaje de error y no guardar ningún cambio.<br>- El sistema debe reflejar el cambio en el historial de la mascota una vez completada la operación. |
+| **Mockup** | <img width="600" alt="Mockup HU16" src="https://github.com/user-attachments/assets/7ddf1c1c-eb7e-45da-b4e4-f379c52a1515" /> |
+
+---
+
+## HU17 — Consultar notificaciones
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Historia de Usuario** | Como adoptante quiero consultar el listado de mis notificaciones para estar al tanto del estado de mis solicitudes y de las vacunas de mi mascota. |
+| **Criterios de aceptación** | - El sistema debe mostrar el listado de notificaciones con su mensaje y el canal por el que se enviaron, de la más reciente a la más antigua.<br>- El sistema solo debe mostrar las notificaciones que pertenezcan al adoptante autenticado.<br>- El sistema debe mostrar un mensaje cuando el adoptante no tenga notificaciones.<br>- El sistema debe mostrar un mensaje de error si ocurre un problema al cargar las notificaciones. |
+| **Mockup** | <img width="600" alt="Mockup HU17" src="https://github.com/user-attachments/assets/a04c1f14-e828-42ae-86b1-bcda196f5e72" /> |
+
+---
+
 ## HU18 — Gestionar solicitudes de adopción de mascotas
 
 | **Elemento** | **Descripción** |
@@ -296,3 +386,13 @@
 | **Historia de Usuario** | Como veterinario quiero programar un seguimiento con fecha de asignación y próxima cita, y consultar los de una mascota, para llevar el control de su salud. |
 | **Criterios de aceptación** | - El sistema debe permitir registrar un seguimiento indicando fecha de asignación, próxima cita, observación y estado.<br>- La fecha de asignación es obligatoria; si falta, el sistema debe rechazar el registro y mostrar un mensaje de error.<br>- La próxima cita no puede ser anterior a la fecha de asignación.<br>- El seguimiento debe estar asociado a una mascota y a un veterinario que existan; en caso contrario el sistema debe mostrar un mensaje de error.<br>- No se puede modificar ni eliminar un seguimiento en estado "Completado"; el sistema debe mostrar un mensaje de error. |
 | **Mockup** |<img width="1024" height="449" alt="HU35 Seguimientos veterinarios@1x" src="https://github.com/user-attachments/assets/97b07ae5-2758-424a-9d12-b73517c69929" /> |
+
+
+
+
+
+
+
+
+
+
